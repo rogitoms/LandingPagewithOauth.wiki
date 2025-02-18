@@ -120,7 +120,7 @@ mounted();
 
 ---
 
-## 🔐 **3. Storing the Authentication Token**
+## **3. Storing the Authentication Token**
 The **access token** is stored using **Pinia**, a Vue state management library.
 
 ```javascript
@@ -164,7 +164,7 @@ export const useAuthStore = defineStore('auth', () => {
 
 ---
 
-## 🛑 **4. Protecting Routes**
+## **4. Protecting Routes**
 To prevent unauthorized access to protected pages, we use **middleware**.
 
 ### **Step 1: Create an Auth Middleware**
@@ -193,7 +193,7 @@ Now, users **cannot access `/dashboard` unless they are logged in**.
 
 ---
 
-## 🔓 **5. Logout Functionality**
+## **5. Logout Functionality**
 To **log out**, simply clear the access token from Pinia.
 
 ```dashboard.vue
@@ -235,7 +235,7 @@ const logout = async () => {
 
 ---
 
-## ✅ **Final Authentication Flow**
+## **Final Authentication Flow**
 1️⃣ **User clicks "Sign in "** → Redirected to OAuth provider.  
 2️⃣ **User logs in on OAuth provider's page**.  
 3️⃣ **Provider redirects back to `/auth/redirect` with an authorization code**.  
@@ -260,9 +260,9 @@ const logout = async () => {
 ---
 
 ## **Next Steps**
-- ✅ Add **refresh token** mechanism to maintain user sessions.  
-- ✅ Store the token in **localStorage** for persistence after page refresh.  
-- ✅ Implement **role-based authentication** to restrict access based on user roles.  
+- Add **refresh token** mechanism to maintain user sessions.  
+- Store the token in **localStorage** for persistence after page refresh.  
+- Implement **role-based authentication** to restrict access based on user roles.  
 
 ---
 
