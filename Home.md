@@ -271,4 +271,4 @@ Feel free to submit issues or feature requests in the **Issues** section!
 
 ---
 
-This guide ensures that **authentication is handled smoothly and securely** in your Nuxt 3 app. 🚀🔥
+This guide ensures that **authentication is handled smoothly and securely** in your Nuxt 3 app. 
