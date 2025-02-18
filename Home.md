@@ -259,13 +259,6 @@ const logout = async () => {
 
 ---
 
-## **Next Steps**
-- Add **refresh token** mechanism to maintain user sessions.  
-- Store the token in **localStorage** for persistence after page refresh.  
-- Implement **role-based authentication** to restrict access based on user roles.  
-
----
-
 ### **Contributing**
 Feel free to submit issues or feature requests in the **Issues** section!
 
